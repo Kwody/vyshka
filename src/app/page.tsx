@@ -2,9 +2,10 @@ import Link from "next/link";
 import { getAllProducts } from "@/lib/products";
 import { ProductGrid } from "@/components/ProductGrid";
 
-const popularProducts = getAllProducts().slice(0, 3);
+export default async function HomePage() {
+  const allProducts = await getAllProducts();
+  const popularProducts = allProducts.slice(0, 3);
 
-export default function HomePage() {
   return (
     <>
       {/* Hero */}

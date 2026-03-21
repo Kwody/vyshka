@@ -33,10 +33,9 @@ export function ProductCard({ product }: ProductCardProps) {
     >
       <article className="card card-hover overflow-hidden">
         <div className="relative aspect-[3/4] overflow-hidden bg-wheat/30">
-          {/* Primary image */}
           <Image
             src={images[0]}
-            alt={product.nameUk}
+            alt={product.name_uk}
             width={800}
             height={1000}
             className={`absolute inset-0 h-full w-full object-cover transition duration-700 ${
@@ -45,11 +44,10 @@ export function ProductCard({ product }: ProductCardProps) {
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           />
 
-          {/* Second image on hover */}
           {hasMultiple && (
             <Image
               src={images[1]}
-              alt={`${product.nameUk} — фото 2`}
+              alt={`${product.name_uk} — фото 2`}
               width={800}
               height={1000}
               className="absolute inset-0 h-full w-full object-cover opacity-0 transition duration-700 group-hover:opacity-100 group-hover:scale-105"
@@ -60,7 +58,7 @@ export function ProductCard({ product }: ProductCardProps) {
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal/60 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
 
           <div className="absolute left-3 top-3 flex flex-col gap-2">
-            {product.inStock ? (
+            {product.in_stock ? (
               <span className="badge bg-forest/90 text-white backdrop-blur-sm">
                 В наявності
               </span>
@@ -76,7 +74,6 @@ export function ProductCard({ product }: ProductCardProps) {
             )}
           </div>
 
-          {/* Photo count badge */}
           {hasMultiple && (
             <div className="absolute right-3 top-3 flex items-center gap-1 rounded-full bg-charcoal/50 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -107,7 +104,7 @@ export function ProductCard({ product }: ProductCardProps) {
                 {product.region ?? product.category}
               </p>
               <h2 className="mt-1 truncate font-display text-lg font-bold text-charcoal transition group-hover:text-coral">
-                {product.nameUk}
+                {product.name_uk}
               </h2>
             </div>
             <span className="shrink-0 font-display text-xl font-bold text-charcoal">
@@ -116,7 +113,7 @@ export function ProductCard({ product }: ProductCardProps) {
           </div>
 
           <p className="mt-2 text-sm text-ink/60 line-clamp-2">
-            {product.descriptionUk}
+            {product.description_uk}
           </p>
 
           <div className="mt-3 flex flex-wrap gap-1.5">

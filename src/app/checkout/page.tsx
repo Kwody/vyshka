@@ -245,7 +245,7 @@ export default function CheckoutPage() {
                     <div className="h-24 w-20 shrink-0 overflow-hidden rounded-xl bg-wheat/30">
                       <Image
                         src={imgUrl}
-                        alt={item.product.nameUk}
+                        alt={item.product.name_uk}
                         width={160}
                         height={192}
                         className="h-full w-full object-cover"
@@ -254,7 +254,7 @@ export default function CheckoutPage() {
                     <div className="flex flex-1 flex-col justify-between min-w-0">
                       <div>
                         <h3 className="font-display font-bold text-charcoal truncate">
-                          {item.product.nameUk}
+                          {item.product.name_uk}
                         </h3>
                         <p className="text-sm text-ink/60">Розмір: {item.size}</p>
                       </div>
@@ -541,7 +541,7 @@ export default function CheckoutPage() {
                   {items.map((item) => (
                     <div key={`${item.product.id}-${item.size}`} className="flex items-center justify-between gap-3 text-sm">
                       <div className="min-w-0">
-                        <p className="font-medium text-charcoal truncate">{item.product.nameUk}</p>
+                        <p className="font-medium text-charcoal truncate">{item.product.name_uk}</p>
                         <p className="text-ink/50">Розмір: {item.size} × {item.quantity}</p>
                       </div>
                       <span className="shrink-0 font-semibold text-charcoal">
@@ -586,7 +586,7 @@ export default function CheckoutPage() {
                   <div className="h-12 w-10 shrink-0 overflow-hidden rounded-lg bg-wheat/30">
                     <Image
                       src={getProductImageUrl(item.product)}
-                      alt={item.product.nameUk}
+                      alt={item.product.name_uk}
                       width={80}
                       height={96}
                       className="h-full w-full object-cover"
@@ -594,7 +594,7 @@ export default function CheckoutPage() {
                   </div>
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-sm font-medium text-charcoal">
-                      {item.product.nameUk}
+                      {item.product.name_uk}
                     </p>
                     <p className="text-xs text-ink/50">
                       {item.size} × {item.quantity}
