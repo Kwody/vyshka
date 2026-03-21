@@ -1,11 +1,8 @@
 import { notFound } from "next/navigation";
-import { getAllProducts, getProductBySlug } from "@/lib/products";
+import { getProductBySlug } from "@/lib/products";
 import ProductClient from "./ProductClient";
 
-export async function generateStaticParams() {
-  const products = await getAllProducts();
-  return products.map((p) => ({ slug: p.slug }));
-}
+export const revalidate = 0;
 
 export default async function ProductPage({
   params,
